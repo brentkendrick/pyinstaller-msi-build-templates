@@ -1,0 +1,64 @@
+# Python Build System Templates - .gitignore
+
+# Build artifacts that should not be committed
+build/
+dist/
+*.exe
+*.msi
+*.wixpdb
+*.wxs
+versionfile.txt
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.env/
+.venv/
+env/
+venv/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Windows specific
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# PyInstaller generated files
+*.spec
+*.toc
+*.pkg
+warn-*.txt
+xref-*.html
+
+# WiX generated files  
+*.wixobj
+*.cab
+*.msi
+*.msm
+*.msp
+
+# Certificate files (keep these private!)
+*.pfx
+*.p12
+*.cer
+*.crt
+
+# Project-specific customizations (these will be different for each project)
+# Uncomment these if you want to prevent sharing customized versions:
+# build_all.ps1
+# create_version_file.py

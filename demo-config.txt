@@ -1,0 +1,19 @@
+# Example Installation Configuration
+# This file demonstrates how install-build-system.ps1 can be used with predefined settings
+
+# Basic project information
+PROJECT_NAME=myapp
+COMPANY_NAME=My Company
+APPLICATION_NAME=My Application
+FILE_DESCRIPTION=My application description
+CURRENT_YEAR=2025
+
+# Build system paths (relative to project root)
+PYINSTALLER_DIR=pyinstaller
+SPEC_FILE=main.spec
+
+# Example usage:
+# .\install-build-system.ps1 -DestinationPath "C:\MyProject" -ConfigFile "demo-config.txt"
+
+# Note: This is a demonstration file. The interactive installation process
+# is recommended for first-time users to understand all the options.
