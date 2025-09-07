@@ -1,4 +1,4 @@
-# Code signing script for fpconvert executable and MSI installer
+# Generic Code Signing Script and MSI installer
 param(
     [Parameter(Mandatory=$false)]
     [string]$ExecutablePath,
@@ -7,15 +7,15 @@ param(
     [string]$CertificateThumbprint = "YOUR_CERTIFICATE_THUMBPRINT_HERE"
 )
 
-Write-Host "fpconvert Code Signing Script" -ForegroundColor Green
+Write-Host "Generic Code Signing Script" -ForegroundColor Green
 Write-Host "=============================" -ForegroundColor Green
 
 # Auto-detect executable if not provided
 if (-not $ExecutablePath) {
-    Write-Host "Auto-detecting fpconvert executable..." -ForegroundColor Yellow
+    Write-Host "Auto-detecting executable executable..." -ForegroundColor Yellow
     
-    $onefilePath = "pyinstaller\dist\fpconvert.exe"
-    $onefolderPath = "pyinstaller\dist\fpconvert\fpconvert.exe"
+    $onefilePath = "pyinstaller\dist\executable.exe"
+    $onefolderPath = "pyinstaller\dist\executable\executable.exe"
     
     if (Test-Path $onefilePath) {
         $ExecutablePath = $onefilePath
@@ -24,7 +24,7 @@ if (-not $ExecutablePath) {
         $ExecutablePath = $onefolderPath
         Write-Host "[SUCCESS] Found onefolder build: $ExecutablePath" -ForegroundColor Green
     } else {
-        Write-Error "Could not find fpconvert executable in expected locations:"
+        Write-Error "Could not find executable executable in expected locations:"
         Write-Host "  Onefile:   $onefilePath"
         Write-Host "  Onefolder: $onefolderPath"
         Write-Host ""

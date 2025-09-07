@@ -57,7 +57,7 @@ build-system-templates/
 1. **Test Changes in Original Project:**
 
    ```powershell
-   # Make improvements in fpconvert project
+   # Make improvements in original project
    .\build_all.ps1  # Test the changes
    ```
 

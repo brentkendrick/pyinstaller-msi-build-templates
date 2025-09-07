@@ -4,7 +4,7 @@
 
 ### 1. Copy Required Files
 
-Copy these files from the fpconvert project to your new project:
+Copy these files from the template repository to your new project:
 
 ```
 your-project/
